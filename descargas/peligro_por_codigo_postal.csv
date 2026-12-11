@@ -1,0 +1,163 @@
+﻿cp,municipio_sepomex,zona,asentamientos,area_ha,ha_modelado,pct_modelado,inund_10,alto_10,alto_ha_10,inund_50,alto_50,alto_ha_50,inund_100,alto_100,alto_ha_100,hondonada_ha,ranking,lon,lat
+25188,Saltillo,Urbano,Río Verde,5.6,5.6,100.0,62.1,48.6,2.7,88.6,82.9,4.6,95.0,87.9,4.9,0.0,0,-101.01979,25.41723
+25186,Saltillo,Urbano,San Miguel; El Edén,23.3,23.3,100.0,52.4,39.3,9.2,58.4,53.8,12.5,59.6,56.0,13.0,0.0,1,-101.01979,25.41268
+25198,Saltillo,Urbano,Los Pinos,9.4,9.3,99.0,25.3,17.6,1.6,41.2,36.9,3.4,42.9,40.3,3.8,0.0,0,-101.0261,25.40613
+25208,Saltillo,Urbano,Jardines del Campestre Residencial; Loma Blanca; Los Bosques; Vivennto Residencial; Nogalar del Campestre; Campestre Capellanía,142.6,142.4,100.0,40.1,10.3,14.7,58.1,25.8,36.7,63.5,32.2,45.8,0.0,1,-100.95099,25.49403
+25167,Saltillo,Urbano,Guayulera Tierra y Esperanza; Ampliación Pacheco; Providencia; Privada Coahuila y Zacatecas,15.2,15.2,100.0,18.9,13.9,2.1,30.0,22.1,3.4,58.4,27.1,4.1,0.0,0,-101.01847,25.41986
+25197,Saltillo,Urbano,Ladrilleros; Los Rosarios Popular; La Esmeralda; La Joyita; El Morillo; La Romita,49.6,49.7,100.0,20.9,15.4,7.6,27.6,23.6,11.7,29.1,25.6,12.7,0.0,1,-101.02824,25.40192
+25194,Saltillo,Urbano,Ignacio Zaragoza Popular; Valle Verde; Julieta Pérez; Diana Laura Riojas de Colosio; Los Berros,66.8,67.0,100.0,19.5,13.1,8.8,27.0,21.6,14.5,29.6,24.8,16.6,2.5,1,-101.0339,25.39536
+25350,Arteaga,Urbano,Ambrosía Residencial; Arteaga Centro,323.6,323.7,100.0,18.3,12.2,39.5,23.3,20.0,64.7,24.1,21.8,70.7,0.7,1,-100.84857,25.45249
+25038,Saltillo,Urbano,Condesa; Ampliación San Ramón,17.2,17.2,100.0,17.7,5.6,1.0,29.8,14.2,2.4,35.8,18.1,3.1,0.0,0,-100.97918,25.41105
+25352,Arteaga,Urbano,Autopista; Residencial la Nogalera; Santa Elena; El Mirador; Jardín; La Partición,301.3,301.4,100.0,12.4,8.5,25.5,21.6,13.3,40.2,27.1,17.7,53.4,0.5,1,-100.83714,25.45512
+25160,Saltillo,Urbano,Alameda; Del Valle; Zamora; Bordo Ferrocarril; Huerta los Pilares; Privada Quinta Narro,83.1,83.2,100.0,11.9,7.6,6.3,20.7,14.4,12.0,26.6,17.7,14.8,0.4,1,-101.01782,25.42695
+25117,Saltillo,Urbano,Ankara Residencial; Triana; Privada Lantana; Privada Luxor; Villas Castellana; Real Ankara; El Rocal Residencial; Santa Fe,345.4,345.4,100.0,13.0,7.8,26.8,22.0,13.6,47.0,27.5,16.8,58.0,2.6,1,-101.00734,25.47479
+25905,Ramos Arizpe,Rural; Urbano,Ramos Arizpe Industrial Park; VYNMSA Ramos Arizpe Industrial Park Sector II; Los Cedros; Rincón de los Pinos; La Providencia; VYNMSA Ramos Arizpe Industrial Park IV; Parajes de los Pinos,1579.1,1578.6,100.0,14.6,6.2,97.9,22.8,12.3,194.6,25.6,14.8,233.4,4.9,1,-100.98327,25.51108
+25036,Saltillo,Urbano,Huertas de Venancio,6.5,6.6,100.0,13.3,12.7,0.8,15.2,13.9,0.9,15.2,14.5,1.0,0.0,0,-100.98256,25.40749
+25207,Saltillo,Urbano,Los Algodones; Country Club Residencial; Puerta del Sol; El Suspiro; Valle Hermoso; Los Cedros Residencial; Albatros Residencial,389.7,389.6,100.0,12.3,5.9,23.2,20.2,12.0,46.6,22.7,13.9,54.2,1.2,1,-100.95749,25.50477
+25088,Saltillo,Urbano,Hacienda Narro; Villas de San Francisco; Viñedos el Álamo; Agua Nueva; Ricardo Flores Magón; Nueva Jerusalén; El Álamo; 23 de Noviembre; El Progreso; María del Carmen Cavazos; Australia; 12 de Octubre; La Esperanza; San Juanita; El Álamo II; Mario Ortiz Rodríguez; El Álamo,493.0,493.2,100.0,12.4,5.1,25.3,21.5,10.9,53.8,26.3,13.5,66.4,4.1,1,-101.03341,25.37892
+25138,Saltillo,Urbano,González Norte; Altaria Residencial; Emilio Carranza; Valle Universidad; Privada Guadalupe; Cerrada Guadalupe,59.8,59.8,100.0,9.4,6.8,4.0,27.4,9.5,5.7,39.9,13.4,8.0,1.2,1,-101.00563,25.43915
+25206,Saltillo,Urbano,Jardines Coloniales; Parque Industrial Ventura; Las Quintas; Privada Coloniales,123.5,123.6,100.0,27.3,5.3,6.6,41.3,9.4,11.6,46.4,12.8,15.8,0.3,1,-100.96786,25.50024
+25107,Saltillo,Urbano,Asturias; Portal de Asturias; Rincón de Asturias; Valle Verde Sector II; Nuevo México,54.3,54.3,100.0,7.1,4.9,2.7,13.2,10.5,5.7,15.4,12.4,6.7,0.0,1,-100.99456,25.4789
+25256,Saltillo,Urbano,Real de Peña,29.4,29.4,100.0,9.9,4.2,1.2,21.5,9.5,2.8,26.5,12.2,3.6,0.2,1,-100.96924,25.46818
+25315,Saltillo,Rural; Urbano,Buenavista; La Angostura; Rincón de los Pastores; Eulalio Gutiérrez Treviño; Ampliación Rincón de los Pastores,399.6,399.4,100.0,10.1,2.6,10.2,20.4,8.5,34.0,24.0,11.9,47.7,3.2,1,-101.03696,25.35022
+25204,Saltillo,Urbano,Habita; Los González; San Alberto; Residencial San Patricio; El Portal; Privada Emilio Rodríguez; La Cantera Residencial; Habita II; La Joya; Albareda Residencial; Saqqara; Los Pinos; Valle Real; Villa Toscana; Villas de San Miguel; Los Siller; San Patricio Plus; San José Residencial; Hacienda San Jerónimo; Villas de Aranjuez,864.5,864.7,100.0,14.8,4.3,36.8,24.4,9.5,82.4,27.6,11.3,97.7,2.0,1,-100.95064,25.47083
+25069,Saltillo,Urbano,Villa Universidad; Valle de Lourdes; Las Haciendas,42.4,42.4,100.0,10.5,5.7,2.4,11.7,9.2,3.9,12.1,10.7,4.6,0.2,1,-100.99241,25.39299
+25193,Saltillo,Urbano,Héroes de Nacozari,263.8,263.7,100.0,8.1,5.0,13.3,11.6,8.3,21.9,13.0,9.9,26.1,0.4,1,-101.04319,25.39038
+25354,Arteaga,Rural; Urbano,Los Pioneros; Las Casas; Valle Real; Las Flores; Estrella de David; Los Cedros; Privada Alameda; Canoas; EL Potrero; Hacienda del Peñol; Kilómetro Doce y Medio; Loma Alta; Los Portales; Parque Industrial Davisa Arteaga II; Pedregal de las Lomas; Universidad Autónoma de Coahuila; Valle Real; Valle Real y los Cedros; San Isidro de las Palomas; El Refugio; La Joya; Ejidal; Luis Donaldo Colosio; Loma Bonita; Loma Alta,1630.3,1630.2,100.0,8.6,5.4,87.6,13.0,8.5,139.2,14.7,9.8,159.3,6.6,1,-100.86875,25.464
+25902,Ramos Arizpe,Urbano,Hacienda de las Flores; La Estación; Residencial Palmeras; Real del Valle; Valle de los Pinos; Lomas de Villasol; Valparaíso; Privada Encinales; La Libertad; El Baratillo; La Esmeralda; La Tenería; Girón de Castro; Lázaro Cárdenas; El Escorial; El Mirador; Analco; La Palma; Anacahuita; Peña Alta; La Ciénega; Subdivisión Girón de Castro; El Cura; Armillita; Cañadas del Mirador; El Cactus; Jardines de Analco; Santa Luz Analco; Valle Poniente; Privada Esmeralda; Parajes del Valle; Villa Sol; Ampliación la Ciénega; Urbivilla del Real,1531.3,1531.5,100.0,8.5,5.4,82.0,13.5,7.7,117.9,16.0,8.9,136.8,4.9,1,-100.96738,25.55724
+25100,Saltillo,Urbano,Nazario S Ortiz Garza; Industrial Valle de Saltillo; Hacienda San Rafael; Omega; La Purísima,195.3,195.6,100.0,3.9,2.5,5.0,9.6,6.9,13.5,13.6,8.5,16.6,1.2,1,-101.0007,25.46502
+25014,Saltillo,Urbano,10 de Abril; San Pedro de los Pinos; Cecilia Ocelli de Salinas,15.9,16.0,100.0,7.8,1.0,0.2,12.0,7.0,1.1,12.2,8.5,1.4,0.0,0,-100.94774,25.41292
+25022,Saltillo,Urbano,Centro Metropolitano; Parque las Maravillas,242.4,242.6,100.0,10.2,2.8,6.9,14.5,6.9,16.8,16.1,8.5,20.6,2.6,1,-100.96671,25.41726
+25297,Saltillo,Urbano,La Hibernia; Los Cipreses; Nueva Libertad; Los Tulipanes; Alcazar Residencial; Los Chabacanos; Gustavo Díaz Ordaz; La Fragua; Privada Tulipanes; Los Olivos Residencial; El Baluarte; El Rosario; Balcones de la Aurora,157.2,157.2,100.0,16.2,1.3,2.1,31.6,5.0,7.9,36.1,8.5,13.4,0.0,1,-100.949,25.45656
+25903,Ramos Arizpe,Rural; Urbano,Rincón del Valle; Lomas del Valle II; Mesón del Norte; Industrial 360 2da. Etapa; Santa María (Santa María del Rosario); Veredas; Jardín; Año de Juárez; San Antonio; Eulalio Gutiérrez; Capellanía; Del Bosque; La Hacienda; Loma Linda; Molinos del Rey; Nuevo Ramos Arizpe; Fidel Velázquez; Torremolinos; Parque Industrial Ramos Arizpe; Parque Industrial Santa María; El Capitán; La Ermita; Alameda; Villamagna; Santa María; Villas de Santa María; Lomas del Valle; Privadas el Campanario,3160.2,2817.0,89.0,7.9,4.3,121.2,12.8,7.2,203.2,14.9,8.3,235.1,4.0,1,-100.92789,25.56823
+25110,Saltillo,Urbano,Ciudad las Torres; Las Torres; Nuevo Atardecer; Portales; Evaristo Pérez Arreola; Valle de las Torres; Flora Ortega; El Rodeo; Valle Azteca; La Florencia; Valle de las Torres II; Balcones de las Torres; Valle Satélite,307.6,307.7,100.0,8.9,4.6,14.0,15.1,6.9,21.3,18.4,8.0,24.6,2.8,1,-101.01899,25.47159
+25130,Saltillo,Urbano,Anáhuac; Antonio Cárdenas; Gustavo Espinosa Mireles; Isabel Amalia Dávila,91.2,91.0,100.0,5.8,2.5,2.3,13.7,5.9,5.4,18.4,7.9,7.2,1.7,1,-101.01223,25.44042
+25115,Saltillo,Urbano,Satélite Norte; Santorini; Saltillo 2000; Portal de los Agaves; Portal del Quijote; San José de Flores; Portal del Pedregal,779.7,780.0,100.0,7.9,2.7,21.0,12.4,5.8,45.3,14.3,7.0,54.5,3.6,1,-101.03648,25.46693
+25123,Saltillo,Rural; Urbano,Pedregal de los Santos Sur; Ejido Padres Santos; La Parcela 74; La Magueyada; Ejido la Vega,143.8,143.8,100.0,6.6,4.9,7.0,13.6,6.1,8.8,16.7,6.6,9.5,1.3,1,-101.05508,25.45121
+25368,Arteaga,Rural,Server Industrial Park,1175.5,1175.4,100.0,5.3,4.0,47.2,8.8,5.9,69.1,11.1,6.4,74.9,6.3,0,-100.89746,25.48546
+25908,Ramos Arizpe,Rural; Urbano,Parque Industrial Amistad Aeropuerto; Corredor Industrial Insignia; Micro Parque Industrial Aeropuerto; San Juan Bautista; Parque Industrial Amistad Chuy María Coahuila; Parque Industrial Amistad Premier; Parque Industrial Partners; Landeros,4612.9,4613.1,100.0,5.6,2.6,121.1,10.2,5.1,237.2,12.2,6.2,287.8,6.9,1,-100.89598,25.53825
+25083,Saltillo,Urbano,El Refugio la Soledad; Hacienda del Refugio; Parque Industrial la Angostura; Sierra del Sur; Hacienda el Mimbre; Amistad Alianzas,312.2,312.2,100.0,6.0,1.9,5.8,12.2,4.4,13.6,15.0,5.6,17.5,0.4,1,-101.02241,25.36706
+25137,Saltillo,Urbano,Pueblo Insurgentes; Paraíso; Hacienda la Magueyada,89.9,90.0,100.0,4.8,3.2,2.9,7.4,4.8,4.3,8.8,5.3,4.8,2.1,1,-101.01165,25.44877
+25254,Saltillo,Urbano,San Isidro,36.0,36.0,100.0,6.7,3.2,1.2,10.6,4.6,1.6,12.3,5.2,1.9,2.3,1,-100.97177,25.46187
+25355,Arteaga,Urbano,Bella Unión,695.7,696.1,100.0,4.1,2.9,20.0,6.7,4.3,30.3,7.6,4.8,33.4,5.3,1,-100.81833,25.43225
+25253,Saltillo,Urbano,Alpes Norte; Lagos Continental; Residencial los Reales; Centro de Investigación en Química Aplicada,88.3,88.2,100.0,6.3,3.4,3.0,14.5,4.1,3.6,19.3,4.7,4.1,0.5,1,-100.97158,25.45477
+25286,Saltillo,Urbano,Guanajuato Oriente; Los Adobes,23.6,23.7,100.0,7.6,0.3,0.1,10.1,3.4,0.8,11.1,4.7,1.1,0.0,1,-100.97659,25.43849
+25298,Saltillo,Urbano,Portareal Residencial; Universidad la Salle; La Libertad el Puente; La Aurora; Los Manantiales; Las Canteras; Terrazas Residencial; Villas la Joya; La Libertad; La Trinidad; Real de Torrecillas Residencial; Villa Fontana; Tierra Santa Residencial; Lenna Residencial; Villa Colonial; Plaza Armillita; Bosques de la Aurora; Jardines del Plaza; Cerrada del Plaza; La Herradura; Privadas Plaza; La Escondida; Faena; Rincón Campestre; Monte Sabino Residencial; Las Villas Residencial; Montalia; Emiliano Zapata; San Ángel; Santa Cristina; La Palmilla; Rosales de la Aurora; La Cieneguita; San Luis; Real de Villas de la Aurora; El Toreo; Hacienda San Carlos; La Ciudadela; Los Molinos; Torrecillas y Ramones; Jardines de los Bosques; Residencial Plaza; San José Oriente; Conejo Ixtlero; Villa Bonita; Villas de San Sebastián; Rincones de la Aurora; Alondra; Villas de Guadalupe; Villas del Camino Real; Puerta del Rey,952.7,952.7,100.0,10.4,1.3,12.0,21.8,3.1,29.2,27.6,4.3,41.2,0.0,1,-100.92492,25.45356
+25930,Ramos Arizpe,Rural,San Lucas; San José de los Nuncios,21156.1,16684.8,79.0,3.9,1.5,249.0,6.8,3.4,575.4,7.9,4.2,700.9,9.4,0,-100.73941,25.54719
+25360,Arteaga,Rural,Los Lirios,9211.7,6390.5,69.0,4.3,1.0,64.6,9.3,2.6,166.6,11.0,4.0,256.2,0.0,0,-100.54023,25.37814
+25180,Saltillo,Urbano,Chamizal; Guayulera; Ruiz Cortines,121.2,121.3,100.0,5.2,2.3,2.8,9.5,3.3,4.0,12.1,3.8,4.6,0.3,1,-101.02464,25.41653
+25116,Saltillo,Urbano,Valencia; Andalucía; San Isidro,903.2,902.9,100.0,3.6,1.2,11.3,5.9,3.1,28.0,7.3,3.7,33.6,5.4,1,-101.01076,25.49196
+25363,Arteaga,Rural,Puerto Carbonera; Las Copetonas; Piedra Blanca (El Ranchito),14168.8,13515.0,95.0,3.1,1.4,191.0,5.2,2.9,387.3,6.0,3.5,467.5,9.2,0,-100.66852,25.4478
+25290,Saltillo,Urbano,América; Europa; Oceanía; Oceanía Boulevares; Saltillo 400; Valle de las Flores INFONAVIT; Privadas de Aragón; Portales de Aragón; Las Flores; Avícola,334.5,334.3,100.0,3.2,2.3,7.6,4.9,2.9,9.8,5.9,3.4,11.4,2.9,1,-100.96737,25.44303
+25019,Saltillo,Urbano,Conquistadores; Privada Nogal I; La Nogalera; El Cerrito; Nueva Tlaxcala; Rubén Jaramillo; Tierra y Libertad; La Morita; Nueva Imagen; El Ejido; El Nogalar; Nuevo Amanecer; Las Candelarias; Postal Cerritos; San José; Los Lirios; Candelarias Residencial; Santa María; Las Maravillas; Villa Fundadores,299.3,299.4,100.0,4.0,1.0,3.1,8.3,2.9,8.6,10.9,3.4,10.3,0.2,1,-100.95435,25.4076
+25150,Saltillo,Urbano,Alfredo V Bonfil; Mirador; Universo; Valle de las Flores Popular,80.0,79.9,100.0,5.5,0.9,0.7,10.0,2.9,2.3,12.2,3.4,2.7,0.2,1,-101.02267,25.42875
+25393,Arteaga,Rural,El Diamante,5890.4,5890.3,100.0,3.0,1.3,75.9,5.5,2.7,160.1,6.8,3.3,195.8,2.6,0,-100.8231,25.3745
+25356,Arteaga,Rural; Urbano,Valle del Oriente; Parque Industrial Fundadores; Privadas los Llanos; 4 de Octubre; 11 de Octubre; Ampliación California; Arteaga Industrial Park; Campestre San Antonio; Maderas y Empaques Industriales Forestales; Parque Industrial Davisa Arteaga; Privada Buenos Aires; San Jerónimo,528.1,528.0,100.0,3.7,1.3,6.7,6.8,2.6,13.6,9.2,3.2,17.2,0.0,1,-100.88352,25.44341
+25203,Saltillo,Urbano,Las Magnolias; Jacarandas Jardín; Nuestra Señora de Fátima,49.5,49.7,100.0,4.0,2.9,1.4,7.2,3.2,1.6,9.5,3.2,1.6,0.0,1,-100.96089,25.44558
+25200,Saltillo,Urbano,Las Huertas; Los Rodríguez; Arboledas Residencial; Los Zendejos; La Rioja Terrán; La Rioja; Villanatura; Villas de Sayavedra; Jardines de Versalles; Las Cabañas; Villas del Ranchito; Rincón de Sayavedra,215.1,215.5,100.0,3.3,2.2,4.7,5.6,3.0,6.4,7.3,3.2,7.0,0.0,1,-100.96436,25.48496
+25015,Saltillo,Urbano,Fundadores; El Pedregal; Fuentes del Pedregal; Edgar Puente; Nueva Vida; Villa de Santiago; Lomas del Pedregal; Lomas de Zapaliname; Valle de las Aves; Salomón Abedrop; Lomas de San Francisco; Nueva Independencia; Nuevo Progreso; Introductores de Ganado,365.8,365.5,100.0,4.3,1.6,5.8,8.2,2.5,9.1,9.9,3.1,11.2,0.5,1,-100.9491,25.40314
+25240,Saltillo,Urbano,Kiosco; Jardín; La Salle; Privadas Luxemburgo; Santiago; San Luis; Villas de San Fernando; Villa Olímpica Oriente,186.6,186.4,100.0,12.1,0.0,0.0,21.8,0.7,1.3,28.4,3.0,5.5,0.0,1,-100.98729,25.45576
+25128,Saltillo,Urbano,Josefa Ortiz de Domínguez; Puerto de Flores; 1° de Mayo,315.2,315.5,100.0,3.5,1.6,5.0,5.7,2.4,7.5,6.6,3.0,9.4,0.0,1,-101.04328,25.43973
+25296,Saltillo,Urbano,Bonanza; Bugambilias; La Florida; Nueva Aurora; Villas de la Aurora; Hacienda la Aurora Residencial; Cruz del Aire; Rincón de la Florida; La Rosa; Los Geranios,114.9,115.1,100.0,7.9,1.8,2.0,17.2,2.4,2.8,21.8,3.0,3.5,0.2,1,-100.95242,25.44311
+25050,Saltillo,Urbano,Benito Juárez; María del Carmen Cabello; Centenario; Chapultepec; La Madrid; Rosa María Gutiérrez,161.4,161.5,100.0,3.5,2.2,3.5,4.8,2.7,4.4,5.4,2.9,4.7,0.7,1,-100.99146,25.4033
+25023,Saltillo,Urbano,Universidad Pueblo; Montevista; Cantabria; Nueva Esperanza; La Palma; El Paraíso; San Vicente; Arboledas Popular; Loma Bonita; Valle de las Palmas; Valle de Santa Elena; La Rosaleda,169.2,169.0,100.0,4.1,0.8,1.4,6.3,2.7,4.5,7.3,2.8,4.8,0.4,1,-100.96976,25.40694
+25010,Saltillo,Urbano,Vista Hermosa; La Fuente; Privada la Misión; Privada la Campana; Nuevo Saltillo; Privada de San Javier; Solidaridad; Parajes de la Sierra,181.7,181.6,100.0,6.8,0.6,1.0,16.9,1.5,2.8,20.8,2.8,5.1,0.7,1,-100.9469,25.40467
+25367,Arteaga,Rural,La Nogalera,2449.2,2449.0,100.0,2.7,1.0,25.2,4.7,2.2,53.6,5.5,2.7,66.5,6.2,0,-100.83459,25.48769
+25366,Arteaga,Rural,El Carmen (Las Vigas),10465.7,10357.5,99.0,2.5,1.0,104.9,4.5,2.1,218.9,5.2,2.6,270.7,5.5,0,-100.69448,25.49672
+25933,Ramos Arizpe,Rural,San Gregorio (Comunidad San Gregorio); Higueras; Ojo Caliente,26014.6,615.8,2.0,2.0,0.5,3.2,4.4,1.8,11.1,5.4,2.6,15.8,0.0,0,-100.87454,25.64731
+25270,Saltillo,Urbano,Cumbres; Latinoamericana; Alpes; Los Ángeles; El Charquillo,167.1,167.1,100.0,6.3,1.0,1.6,11.6,2.0,3.3,14.4,2.5,4.2,2.4,1,-100.97956,25.44674
+25084,Saltillo,Urbano,Lomas del Sur; Valle de San Lorenzo; La Estrella; 69 Batallón de Infantería; Las Teresitas; Niños Héroes; Lomas del Refugio; Las Rosas; Colinas de San Lorenzo; Parajes de Santa Elena; Hacienda las Isabeles; Villas de la Angostura; Ampliación la Estrella; Nuevo Teresitas,636.2,636.2,100.0,2.2,1.2,7.9,4.0,2.1,13.3,4.9,2.5,15.7,0.2,1,-101.00862,25.35923
+25209,Saltillo,Urbano,Los Valdez; Villa San Juan; Rincón de los Adobes; Rincón de Alcántara; Sorrento; Lomas de Peña; San Juan Bautista; Torrealta Residencial; Rincón de los Encinos; Punta Bosque; La Poza; Peña Alta; Seterra Residencial; Torrada Residencial; Tossá; Los Almendros Plus; Campestre la Poza; El Campanario; Las Misiones; Quinta Real; Los Arrayanes; Santa Rosa Residencial; Villa del Carmen Residencial,1013.6,1013.7,100.0,9.6,0.1,1.0,19.6,0.9,9.3,27.3,2.5,25.8,1.8,1,-100.93366,25.48489
+25295,Saltillo,Urbano,Residencial el Tapanco; Las Praderas; Las Margaritas,58.7,58.5,100.0,6.8,1.8,1.1,17.9,2.1,1.2,22.5,2.5,1.4,0.2,1,-100.95562,25.4399
+25057,Saltillo,Urbano,El Volcán; Los Nogales; Jesús Cabello; Lomas de San Javier; Colinas de San Francisco; La Herradura; Los Nogales II; Parajes de Oriente,177.5,177.6,100.0,3.1,0.7,1.2,5.2,2.3,4.0,6.2,2.4,4.3,0.6,1,-100.97179,25.39882
+25043,Saltillo,Urbano,Héroes de Chapultepec,9.9,9.9,100.0,5.3,0.0,0.0,7.3,0.0,0.0,8.5,2.4,0.2,0.0,0,-101.00473,25.40117
+25016,Saltillo,Urbano,Ignacio Zaragoza; Residencial los Rosales; Colinas de Santiago; Popular Loma Blanca; Sierra Alta Residencial; Prados de San José; Tres Vientos; Valle de los Almendros; Privada Villas de San José; Nuevo Valle de los Almendros; Ciudad Mirasierra; Lomas del Bosque; Puerta del Oriente; Privadas la Torre; Privada los Magueyes; Loma Linda; Gaspar Valdez; Real del Sol; Recreativo Sección 38; Francisco I Madero Rústico; Nuevo Mirasierra; Privadas Sierras del Oriente; Sierra Blanca; Misión Cerritos; Santa Lucía,1783.6,1783.6,100.0,3.3,0.7,12.8,7.3,1.8,32.5,9.2,2.3,41.2,3.2,1,-100.91352,25.41092
+25056,Saltillo,Urbano,El Salvador,43.0,43.0,100.0,2.7,0.1,0.0,3.4,1.4,0.6,3.6,2.3,1.0,1.0,1,-100.96406,25.39151
+25190,Saltillo,Urbano,5 de Mayo; El Tanquecito; Providencia,21.1,21.0,99.0,1.5,0.6,0.1,4.2,1.7,0.4,6.7,2.3,0.5,0.0,1,-101.03625,25.40331
+25155,Saltillo,Urbano,Los Balcones; Puerto de la Virgen; Rincón de Guadalupe; Valle del Poniente; Las Margaritas,275.1,274.9,100.0,3.8,0.5,1.5,5.8,1.8,5.0,6.5,2.3,6.4,0.0,1,-101.03886,25.42678
+25294,Saltillo,Urbano,Terranova; Terralta; Magisterio Sección 38; Los Zacatones; Parque Industrial Cerritos; Visalta; Terravento; El Sáuz; Santa Bárbara; San José de los Cerritos; Leandro Valle; Los Cerritos; Camino Real; Ex Hacienda los Cerritos; Hacienda Real,438.7,438.5,100.0,3.9,1.1,5.0,11.2,1.9,8.2,14.8,2.3,10.2,0.6,1,-100.92485,25.43691
+25096,Saltillo,Urbano,Miguel Hidalgo; Vistas de Peña; Vistas de Peña Sur; María de León; Federico Berrueto Ramón Popular; Federico Berrueto Ramón; Lomas Verdes,322.2,322.3,100.0,3.6,0.8,2.5,5.1,1.8,5.7,5.5,2.2,7.2,1.5,1,-100.97716,25.38548
+25900,Ramos Arizpe,Urbano,Ramos Arizpe Centro,85.5,85.6,100.0,11.0,0.1,0.1,17.5,1.3,1.1,19.8,2.2,1.9,0.0,1,-100.95131,25.53809
+25305,Saltillo,Rural,Pino Real [Fraccionamiento Campestre]; San José de los Cerritos,6050.6,5955.3,98.0,2.4,0.8,50.2,4.3,1.8,109.0,5.0,2.2,132.0,6.0,0,-100.94025,25.35773
+25000,Saltillo,Urbano,Saltillo Centro,660.8,660.5,100.0,4.5,0.6,3.7,10.1,1.3,8.5,14.2,2.1,13.7,0.9,1,-101.00111,25.42119
+25300,Saltillo,Rural,Providencia; San José de la Joya; Parque Industrial Santa Mónica; Daimler Freightliner; Parque Industrial Alianza Derramadero; Parque Industrial Santa Fe; Chrysler de México; Parque Industrial Derramadero; Parque Industrial Alianza Derramadero Norte,11489.2,6165.9,54.0,2.5,0.7,40.6,4.7,1.4,88.4,5.8,1.9,118.2,11.7,0,-101.12994,25.29591
+25199,Saltillo,Urbano,San Isidro,6.5,6.6,100.0,6.1,0.0,0.0,10.4,0.6,0.0,12.8,1.8,0.1,0.0,0,-101.02278,25.40778
+25365,Arteaga,Rural,El Paraíso; El Tunal; San Juan de los Dolores; Rancho Nuevo,8523.5,4443.9,52.0,2.1,0.7,30.0,4.2,1.4,62.8,4.9,1.8,79.3,0.3,0,-100.4979,25.40849
+25017,Saltillo,Urbano,Ampliación Valle de Morelos; Morelos; Ampliación Morelos Segundo Sector,155.8,155.6,100.0,2.3,1.5,2.3,7.0,1.6,2.6,10.0,1.7,2.7,0.4,1,-100.94354,25.4089
+25154,Saltillo,Urbano,Ejido la Minita,679.5,679.6,100.0,2.9,0.2,1.5,4.8,1.2,8.4,5.5,1.7,11.3,1.2,1,-101.05256,25.41065
+25090,Saltillo,Urbano,Lomas de Lourdes; Valle Dorado,465.1,465.0,100.0,2.6,0.2,1.1,4.3,1.3,5.9,4.8,1.6,7.4,1.7,1,-100.98981,25.37239
+25020,Saltillo,Urbano,Provivienda; San Ramón; Urdiñola; Zapaliname; Indio; San Esteban; Valle de San Ramón,178.1,178.2,100.0,3.9,0.0,0.0,8.0,1.0,1.8,10.4,1.5,2.7,0.0,1,-100.97866,25.41987
+25307,Saltillo,Rural,La Encantada; La Encantada [Estación],7941.4,7939.6,100.0,1.6,0.5,37.4,3.0,1.2,91.6,3.7,1.4,111.2,6.9,0,-101.03936,25.30631
+25265,Saltillo,Urbano,República Poniente,53.1,53.1,100.0,6.3,0.0,0.0,12.1,1.0,0.5,16.5,1.4,0.8,2.2,1,-100.99889,25.43744
+25210,Saltillo,Urbano,Hacienda de Peña; Las Brisas; Los Álamos; Nueva España; Rancho de Peña; Rivera del Valle; Riviera Residencial; La Noria; Villa Vergel Residencial; Privadas de Santiago; Valle las Palmas; Oasis,235.2,235.2,100.0,11.0,0.0,0.0,20.7,0.7,1.8,25.1,1.4,3.4,0.6,1,-100.97842,25.47986
+25085,Saltillo,Urbano,Guadalupe Victoria; Rincón de Foret; Foret; Montevalle; Genaro Vázquez Rojas,62.4,62.3,100.0,5.8,0.1,0.1,7.2,0.8,0.5,7.4,1.4,0.9,0.0,1,-101.02106,25.38365
+25936,Ramos Arizpe,Rural,La Cañada; Cañada Ancha; San Martín (Doce de Diciembre); Las Imágenes; Los Jacalitos; San Martín de las Vacas; Guajardo,29788.0,2742.9,9.0,1.9,0.2,5.1,3.3,1.1,30.2,3.9,1.4,39.6,1.6,0,-101.1289,25.52432
+25097,Saltillo,Urbano,Vicente Guerrero; Las Rosas,112.2,112.2,100.0,2.1,0.1,0.1,2.8,1.1,1.3,3.0,1.3,1.4,0.1,1,-100.98111,25.39305
+25357,Arteaga,Rural,Cumbres de Zapalinamé; San Ignacio; Los Laureles,3818.3,3810.1,100.0,1.6,0.2,7.6,3.7,0.9,33.8,4.5,1.3,49.2,1.2,0,-100.85363,25.41191
+25070,Saltillo,Urbano,Landin; Lomas de Guadalupe; Lourdes; Privada Obregón Sur; Balcones de Landin; Lomas de Landín; Privada Rincón de Salazar,231.3,231.4,100.0,2.4,0.0,0.1,4.0,0.4,0.9,4.7,1.2,2.7,0.0,1,-101.02127,25.39789
+25934,Ramos Arizpe,Rural,San Antonio de Encinas; La Agüita del Rosario; La Campana; San Miguel; Zertuche; Las Encinas; Santo Domingo,32315.5,2915.4,9.0,1.6,0.2,6.6,2.8,0.9,25.4,3.4,1.2,34.8,1.5,0,-101.06191,25.60171
+25092,Saltillo,Urbano,Lomas de Santa Cruz; Humberto Dávila Esquivel; Villas de San Lorenzo; Las Huertas de Lourdes,100.7,100.5,100.0,3.6,0.0,0.0,6.1,0.9,0.9,7.9,1.2,1.2,1.1,1,-101.00773,25.37682
+25140,Saltillo,Urbano,Cerro del Pueblo; Ejército Constitucionalista; Independencia; Panteones; Hacienda San Pablo; Las Mitras; Sierras del Poniente; Azteca; Valle de San Antonio; Campo Verde; Obrera; María Luisa; Antonio Cárdenas Sur,118.0,118.1,100.0,0.1,0.0,0.0,3.7,0.6,0.8,5.3,1.2,1.4,0.1,1,-101.01642,25.43736
+25215,Saltillo,Urbano,Valle San Agustín,47.7,47.8,100.0,0.3,0.0,0.0,2.5,0.0,0.0,4.2,1.1,0.5,2.5,1,-100.96938,25.47287
+25313,Saltillo,Rural,Llanos de la Unión; Llanos de la Unión,4141.4,1205.0,29.0,1.2,0.2,2.2,2.1,0.8,10.2,2.4,1.1,13.0,0.0,0,-101.15627,25.40335
+25280,Saltillo,Urbano,El Olmo; Guanajuato; ISSSTE; Jardines del Lago; República; República Norte; República Oriente; Tecnológico; Rancho las Varas,303.3,303.1,100.0,8.7,0.0,0.1,20.2,0.4,1.2,26.3,1.1,3.2,0.0,1,-100.98633,25.43858
+25390,Arteaga,Rural,Sierra Hermosa,5257.5,1667.6,32.0,1.1,0.3,5.0,2.1,0.7,11.2,2.5,0.9,14.8,1.2,0,-100.83492,25.32375
+25904,Ramos Arizpe,Urbano,La Gran Hacienda; Sierra Morena; San Fernando; Arborea; Alyssa; Valle de Fontanna; Amelia; Los Nogales Residencial; Cerrito de La Cruz; La Nogalera; Villas del Nogalar; Revolución Mexicana; Guanajuato de Arriba; Guanajuato de Abajo; El Ranchito; Huerta Vieja; Manantiales del Valle; Blanca Esthela; Rincón Blanca Esthela; Santos Saucedo; Elsa Hernández; Del Valle; La Soledad; Parque Industrial FINSA; Quinta Manantiales; Portales; Manantiales del Bosque; Santa Fe; Villa Alta; Balcones de Santa Fe; Portal las Palomas; Bonterra,788.9,788.7,100.0,2.0,0.1,0.6,6.2,0.6,5.0,8.6,0.9,6.7,0.0,1,-100.93299,25.51435
+25353,Arteaga,Urbano,Las Huertas; Cumbres de Loma Azul; Mesa de las Cabras; Abraham Cepeda; Ayuntamiento; San Francisco; San Isidro,174.8,174.7,100.0,1.1,0.3,0.6,2.3,0.6,1.1,2.9,0.8,1.4,0.0,1,-100.83897,25.43921
+25013,Saltillo,Urbano,15 de Septiembre; Villa Morelos; Milenio; El Monte del Sinaí; Cordillera; La Cascada; Ampliación Morelos; Amistad; Morelos Nueva Creación; Balcones de Morelos; Valle de Morelos; Parque Industrial Amistad; Privada Morelos; Colibrí,344.9,344.9,100.0,1.0,0.0,0.0,1.8,0.6,2.0,2.3,0.8,2.8,0.0,1,-100.9386,25.40961
+25040,Saltillo,Urbano,Ojo de Agua; San Lorenzo; Barrio Santa Anita; Viramontes; Balcones de Bellavista,54.5,54.5,100.0,2.9,0.0,0.0,5.2,0.6,0.3,5.7,0.8,0.4,0.0,1,-101.01477,25.4083
+25260,Saltillo,Urbano,Insurgentes; Jardines del Valle; Los Maestros; Universidad; Privada Santa María,122.7,122.7,100.0,2.2,0.0,0.0,9.3,0.1,0.2,16.3,0.6,0.7,0.7,1,-100.99941,25.44522
+25225,Saltillo,Urbano,Virreyes Colonial; Brisas Poniente; Virreyes Industrial,264.9,264.6,100.0,2.3,0.1,0.3,4.9,0.4,1.2,6.2,0.5,1.4,0.4,1,-100.98388,25.48631
+25060,Saltillo,Urbano,Bellavista; Francisco I Madero; Segovia Gil; Lázaro Cárdenas; Los Arcos; Lucio Blanco; Miravalle; San Lorenzo Oriente; Luis Donaldo Colosio; Acueducto; La Central; Bellavista Mesa de Arizpe,243.4,243.7,100.0,1.4,0.0,0.0,2.8,0.2,0.6,3.5,0.5,1.1,0.3,1,-101.01121,25.40217
+25030,Saltillo,Urbano,Agua Azul; Arcos de Belén; González Cepeda; Loma de Santa Anita,71.9,71.8,100.0,1.4,0.1,0.1,2.7,0.3,0.2,3.2,0.4,0.3,0.0,1,-100.98442,25.41063
+25284,Saltillo,Urbano,Topo Chico,76.5,76.6,100.0,3.9,0.0,0.0,7.4,0.0,0.0,8.8,0.3,0.2,0.0,1,-100.98671,25.4316
+25230,Saltillo,Urbano,Villa Olímpica; FOVISSSTE Virreyes; Virreyes Residencial,70.5,70.5,100.0,2.7,0.0,0.0,6.1,0.1,0.0,8.2,0.3,0.2,0.3,1,-100.98345,25.4652
+25048,Saltillo,Urbano,Burócratas del Estado; Lomas de Chapultepec,26.3,26.3,100.0,1.4,0.0,0.0,4.0,0.0,0.0,4.9,0.2,0.0,0.0,1,-100.99934,25.40737
+25250,Saltillo,Urbano,Los Doctores; Villas de San Carlos; Villas de San Gabriel; Villas de San Isidro,75.7,75.6,100.0,10.3,0.0,0.0,20.7,0.1,0.0,26.9,0.2,0.2,0.7,1,-100.97749,25.46405
+25124,Saltillo,Urbano,Las Cumbres; Rancho Flores; Loma Dorada; Ocho de Enero; Ignacio Allende; Residencial Rincón de San Vicente,188.8,188.8,100.0,0.4,0.0,0.0,1.0,0.1,0.1,1.3,0.1,0.2,0.1,1,-101.03097,25.44719
+25157,Saltillo,Urbano,Los Fresnos; Valle Escondido; Valle Escondido Sur; Venustiano Carranza,58.1,57.8,100.0,1.6,0.0,0.0,3.6,0.0,0.0,4.6,0.1,0.0,0.0,1,-101.03374,25.43416
+25075,Saltillo,Urbano,26 de Marzo; Ferrocarrilero 7 de Noviembre,33.2,33.1,100.0,0.5,0.0,0.0,0.6,0.0,0.0,0.8,0.0,0.0,0.0,1,-101.01189,25.39416
+25077,Saltillo,Urbano,Los Balcones de Buenavista; Valle Alto,3.6,3.6,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-101.01752,25.39755
+25076,Saltillo,Urbano,Buenos Aires,54.5,54.6,100.0,0.1,0.0,0.0,0.2,0.0,0.0,0.9,0.0,0.0,0.0,1,-101.01638,25.3952
+25045,Saltillo,Urbano,Zapateros; Portal de Santiago,2.1,2.0,98.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-101.01391,25.41365
+25047,Saltillo,Urbano,Los Álamos,5.3,5.2,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.99987,25.40342
+25049,Saltillo,Urbano,Santa María; Simón Bolívar; Águila de Oro,17.3,17.3,100.0,1.6,0.0,0.0,4.2,0.0,0.0,5.1,0.0,0.0,0.0,0,-100.99798,25.412
+25039,Saltillo,Urbano,Deimos,1.4,1.4,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.98176,25.41308
+25034,Saltillo,Urbano,Magisterio Sección 38; Santa Anita; Esther Santos,26.7,26.6,100.0,0.0,0.0,0.0,1.7,0.0,0.0,2.0,0.0,0.0,0.0,1,-100.99423,25.40882
+25068,Saltillo,Urbano,Quinta Esmeralda,2.4,2.4,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-101.00188,25.39914
+25065,Saltillo,Urbano,Huertas de San Lorenzo; 15 de Abril; Cerrada San Lorenzo; Jesús García Corona; Patria Libre; Nueva Reforma,61.9,62.0,100.0,1.1,0.0,0.0,3.1,0.0,0.0,3.5,0.0,0.0,0.2,1,-101.01967,25.40728
+25067,Saltillo,Urbano,Quinta Valle,1.7,1.8,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-101.00283,25.39705
+25086,Saltillo,Urbano,Burócratas Municipales; Ampliación 26 de Marzo; Privada Colombia,84.2,84.1,100.0,1.3,0.0,0.0,5.0,0.0,0.0,6.2,0.0,0.0,0.0,1,-101.0102,25.38821
+25080,Saltillo,Urbano,Eulalio Gutiérrez Treviño; Girasol; Parques de la Cañada; Froylán Mier Narro; Los Periodistas,113.7,113.8,100.0,0.7,0.0,0.0,1.8,0.0,0.0,2.1,0.0,0.0,0.4,1,-101.01418,25.38216
+25220,Saltillo,Urbano,Río Bravo; Virreyes Obrera; Virreyes Popular; Residencial los Encinos; Zona Industrial,158.5,158.5,100.0,2.2,0.0,0.0,5.7,0.0,0.0,7.4,0.0,0.0,0.0,1,-100.99272,25.46433
+25195,Saltillo,Urbano,Patria Nueva,10.4,10.4,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.4,0.0,0.0,0.0,0,-101.03423,25.40182
+25196,Saltillo,Urbano,Santa Teresa,12.8,12.8,100.0,3.1,0.0,0.0,6.5,0.0,0.0,8.4,0.0,0.0,0.6,0,-101.03261,25.40559
+25156,Saltillo,Urbano,Francisco Villa,36.4,36.4,100.0,1.9,0.0,0.0,3.1,0.0,0.0,4.1,0.0,0.0,0.0,1,-101.0276,25.43537
+25168,Saltillo,Urbano,Privada Beta Centauro,1.4,1.5,100.0,2.7,0.0,0.0,5.4,0.0,0.0,8.1,0.0,0.0,0.0,0,-101.02038,25.42273
+25179,Saltillo,Urbano,Los Cuernitos,16.0,16.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-101.02929,25.4205
+25169,Saltillo,Urbano,Brisas del Valle; Unidad Modelo,9.1,9.0,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-101.02139,25.42427
+25170,Saltillo,Urbano,El Bosque; La Minita; La Peñita,106.7,106.6,100.0,0.6,0.0,0.0,1.6,0.0,0.0,2.0,0.0,0.0,0.0,1,-101.03352,25.40921
+25093,Saltillo,Urbano,Santa Mónica; Los Buitres; Colinas del Sur; 10 de Mayo; Hacienda el Cortijo; Mesa de Lourdes; Portal del Sur; Ampliación Colinas del Sur; Los Buitres II,63.6,63.5,100.0,0.4,0.0,0.0,2.5,0.0,0.0,4.3,0.0,0.0,0.0,1,-101.00537,25.38037
+25094,Saltillo,Urbano,Monteverde Residencial; Paseo de la Estrella; Privadas la Estrella; Bosques de las Lomas Residencial; Cumbres Vista Residencial; Portal de las Lomas,102.7,103.0,100.0,0.2,0.0,0.0,1.5,0.0,0.0,2.1,0.0,0.0,0.0,1,-100.99468,25.36394
+25114,Saltillo,Urbano,Parque Industrial las Torres,51.8,52.0,100.0,0.2,0.0,0.0,2.0,0.0,0.0,3.0,0.0,0.0,0.0,1,-101.01554,25.45025
+25113,Saltillo,Urbano,Satélite Sur,61.6,61.2,99.0,0.1,0.0,0.0,0.3,0.0,0.0,0.7,0.0,0.0,0.0,1,-101.02013,25.45135
+25120,Saltillo,Urbano,Francisco I Madero,32.8,32.9,100.0,0.1,0.0,0.0,0.1,0.0,0.0,0.2,0.0,0.0,0.0,1,-101.02736,25.45166
+25125,Saltillo,Urbano,Roma; Adolfo López Mateos,28.2,28.0,100.0,0.3,0.0,0.0,0.9,0.0,0.0,2.0,0.0,0.0,0.0,1,-101.02268,25.44773
+25146,Saltillo,Urbano,Oscar Flores Tapia,28.9,29.2,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1,-101.0215,25.43672
+25147,Saltillo,Urbano,Loma Alta,2.3,2.2,98.0,0.0,0.0,0.0,3.6,0.0,0.0,10.7,0.0,0.0,0.0,0,-101.0177,25.43892
+25087,Saltillo,Urbano,Ampliación Girasol,8.0,8.0,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0,0.0,0.0,0,-101.01467,25.39168
+25306,Saltillo,Rural,Cuauhtémoc; El Recreo,8626.8,514.0,6.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.96384,25.28367
+25293,Saltillo,Urbano,Real Hibernia; Villa Hibernia; Rincón del Cielo; Rinconada de la Hibernia,4.7,4.7,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.94529,25.45509
+25285,Saltillo,Urbano,Joyas del Boulevard,0.9,0.9,98.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.97852,25.4363
+25238,Saltillo,Urbano,Valle de los Virreyes,2.6,2.5,99.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.9868,25.4622
+25239,Saltillo,Urbano,Virreyes Pensiones; Cima de Virreyes Residencial,6.1,6.2,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.98648,25.46654
+25279,Saltillo,Urbano,Residencial los Parques,14.0,14.0,100.0,4.8,0.0,0.0,13.1,0.0,0.0,14.5,0.0,0.0,0.0,0,-100.97869,25.45506
+25277,Saltillo,Urbano,Jardín Oriente,4.0,4.2,100.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.98152,25.45088
+25318,Saltillo,Rural,Palma Gorda,4807.1,91.9,2.0,0.0,0.0,0.0,0.2,0.0,0.0,0.3,0.0,0.0,0.0,0,-101.15582,25.36297
+25369,Arteaga,Rural,Privanzas del Campestre,505.1,505.2,100.0,0.1,0.0,0.1,0.5,0.0,0.1,0.9,0.0,0.1,0.0,0,-100.92371,25.49641
+25320,Saltillo,Rural,El Jagüey de Ferniza; La Peñita,10133.2,364.6,4.0,0.1,0.0,0.0,0.2,0.0,0.0,0.5,0.0,0.0,0.0,0,-101.04205,25.22764
+25324,Saltillo,Rural,Agua Nueva; Agua Nueva; Los Ángeles,18056.0,0.2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-101.12384,25.17473
+25382,Arteaga,Rural,La Rosita; Jame,4111.4,273.5,7.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.62093,25.35473
+25380,Arteaga,Rural,Tierras Prietas; La Presa; Escobedo; La Biznaga,6473.9,157.6,2.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.68535,25.31851
+25386,Arteaga,Rural,El Porvenir; Los Llanos,6581.3,237.5,4.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,-100.75496,25.33042
+25909,Ramos Arizpe,Urbano,Aeropuerto Ramos Arizpe (Plan de Guadalupe),201.8,202.0,100.0,1.0,0.0,0.0,2.7,0.0,0.0,3.2,0.0,0.0,0.0,1,-100.93059,25.53752

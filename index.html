@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saltillo: dónde el agua corre más honda y más rápido</title>
+  <meta name="description" content="Modelo de peligro por inundación para Saltillo, Ramos Arizpe y Arteaga con tormentas de 10, 50 y 100 años de periodo de retorno. Busca tu código postal o colonia.">
+  <meta name="author" content="CEDIL para El Coahuilense">
+  <meta property="og:title" content="Saltillo: dónde el agua corre más honda y más rápido">
+  <meta property="og:description" content="Simulamos tormentas de 10, 50 y 100 años sobre el terreno de la zona metropolitana. Busca tu código postal o colonia y consulta qué parte está en peligro alto.">
+  <meta property="og:image" content="mapas/Saltillo_peligro_inundacion_TR100.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%234c0f12'/%3E%3Cpath d='M16 6c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z' fill='%23f59e0b'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/maplibre-gl/maplibre-gl.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabeza">
+    <div>
+      <p class="ante">Peligro por inundación · Saltillo, Ramos Arizpe y Arteaga</p>
+      <h1>Dónde el agua corre más honda y más rápido</h1>
+    </div>
+    <div class="credito-top">Un estudio de <b>CEDIL</b> para <img src="img/elcoahuilense.svg" alt="El Coahuilense" class="logo-ec-top"></div>
+    <nav>
+      <a href="#metodo">Cómo se hizo</a>
+      <a href="#descargas">Descargas</a>
+    </nav>
+  </header>
+
+  <main class="app">
+    <aside id="panel" aria-label="Controles del mapa">
+      <section class="grupo primero">
+        <span class="tit" id="t-tormenta">Tormenta de 6 horas que ocurre, en promedio, una vez cada…</span>
+        <div class="tormentas" role="radiogroup" aria-labelledby="t-tormenta" id="tormentas"></div>
+      </section>
+
+      <section class="cifras">
+        <div><b id="k-inund">–</b><span>hectáreas urbanas con 15 cm de agua o más</span></div>
+        <div><b id="k-alto" class="rojo">–</b><span>hectáreas urbanas en peligro alto o muy alto</span></div>
+      </section>
+      <p class="entrada">El color dice qué tan peligrosa se vuelve el agua según su profundidad y su velocidad. Toca un código postal para ver sus cifras con las tres tormentas.</p>
+
+      <section class="grupo">
+        <label class="tit" for="q">Buscar código postal o colonia</label>
+        <div class="buscador">
+          <input id="q" type="search" placeholder="Ej. 25194 o Valle Verde" autocomplete="off" enterkeyhint="search">
+          <button id="buscar" type="button" class="boton">Buscar</button>
+        </div>
+        <div id="resultados" aria-live="polite"></div>
+      </section>
+
+      <section class="grupo">
+        <span class="tit">Peligro (profundidad × velocidad)</span>
+        <div class="leyenda">
+          <div class="fila"><span class="sw" style="background:#7f1d1d"></span><span><b>Muy alto.</b> Arrastra a personas y vehículos; daña construcciones.</span></div>
+          <div class="fila"><span class="sw" style="background:#dc2626"></span><span><b>Alto.</b> Peligroso para cualquier persona y vehículo.</span></div>
+          <div class="fila"><span class="sw" style="background:#f59e0b"></span><span><b>Medio.</b> Peligroso para niños, adultos mayores y autos.</span></div>
+          <div class="fila"><span class="sw" style="background:#fde68a"></span><span><b>Bajo.</b> De 15 a 30 cm, corriente lenta.</span></div>
+          <div class="fila"><span class="sw rayado"></span><span><b>Hondonada cerrada</b> en el terreno de 2009: el modelo la llena; puede que hoy drene.</span></div>
+        </div>
+        <span class="tit sub">Capas</span>
+        <label class="tg"><input type="checkbox" id="c-peligro" checked> Peligro por inundación</label>
+        <label class="tg"><input type="checkbox" id="c-hond" checked> Hondonadas cerradas</label>
+        <label class="tg"><input type="checkbox" id="c-cp"> Códigos postales coloreados por % en peligro alto</label>
+        <label class="tg"><input type="checkbox" id="c-urb" checked> Límite de las manchas urbanas</label>
+        <div class="leyenda" id="leyenda-cp" hidden>
+          <div class="fila sub">% de la superficie del CP en peligro alto o muy alto</div>
+          <div class="escala" id="escala"></div>
+        </div>
+      </section>
+
+      <section class="grupo">
+        <span class="tit">Códigos postales con más superficie en peligro alto</span>
+        <p class="nota-chica" id="nota-ranking">Códigos postales urbanos con al menos 20 ha.</p>
+        <ol class="lista" id="lista-cp"></ol>
+      </section>
+    </aside>
+    <div id="mapa" role="region" aria-label="Mapa de peligro por inundación"></div>
+  </main>
+
+  <section class="texto" id="metodo">
+    <div class="estrecho">
+      <h2>Cómo se hizo</h2>
+      <p>Simulamos cómo escurre la lluvia sobre el terreno de la zona metropolitana con un <b>modelo hidráulico en dos dimensiones</b> (inercial local; Bates y otros, 2010; de Almeida y otros, 2012). La lluvia cae sobre cada celda de 20 × 20 m, una parte se infiltra y el resto corre cuesta abajo. El modelo calcula minuto a minuto la profundidad y la velocidad del agua durante ocho horas.</p>
+      <p><b>Terreno.</b> Modelo digital de terreno LiDAR de INEGI, de 5 m de resolución (vuelo de 2009), promediado a 20 m. Antes de usarlo corregimos tres defectos que inventaban inundaciones que no existen:</p>
+      <ul>
+        <li>Los terraplenes de carreteras y vías aparecen en el LiDAR, pero sus alcantarillas y puentes no. Abrimos un paso de agua donde un terraplén cierra un arroyo.</li>
+        <li>El modelo solo pasa agua entre celdas que comparten un lado. Conectamos por un lado los cauces que avanzaban en diagonal.</li>
+        <li>Dos bloques del LiDAR tienen una diferencia de altura de unos 7 m a lo largo de una línea que cruza el norte de Saltillo (latitud 25.4986°). La eliminamos repartiéndola en 3 km a cada lado.</li>
+      </ul>
+      <p>Conservamos las hondonadas cerradas de hasta 1.5 m, que pueden ser bajos reales de calles. Las más profundas aparecen rayadas en el mapa porque no sabemos si hoy drenan. Tratamos como sumideros los bancos de material de más de 15 m de profundidad.</p>
+      <p><b>Lluvia.</b> Con la lluvia máxima diaria de cada año en cuatro estaciones del Servicio Meteorológico Nacional (Saltillo DGE, Saltillo Observatorio, Ramos Arizpe y Arteaga) ajustamos una distribución de Gumbel. Pasamos de lluvia diaria a una tormenta de 6 horas con la relación de Bell (1969), con un cociente entre la lluvia de 1 hora y la de 24 horas de 0.40, y la repartimos en bloques alternos de 10 minutos. Resultan 58, 84 y 95 mm para periodos de retorno de 10, 50 y 100 años. La infiltración se calcula con el número de curva del Servicio de Conservación de Suelos (CN 80 fuera de las manchas urbanas y 90 dentro).</p>
+      <p><b>Peligro.</b> Clasificamos cada celda con 15 cm de agua o más según la combinación de profundidad, velocidad y su producto (clases H1 a H6 del <i>Australian Institute for Disaster Resilience</i>, 2017). Las agrupamos en cuatro niveles: bajo (H1), medio (H2–H3), alto (H4) y muy alto (H5–H6).</p>
+      <p><b>Códigos postales.</b> Para cada código postal calculamos qué parte de su superficie queda en peligro alto o muy alto, sin contar las hondonadas cerradas. El ranking incluye solo códigos postales urbanos de al menos 20 ha. Los polígonos son de SEPOMEX y los asentamientos, del Catálogo Nacional de Códigos Postales de Correos de México.</p>
+      <p><b>Contraste.</b> Dos códigos postales que la prensa local ha señalado como zonas de riesgo por inundación, el 25194 (Diana Laura, Valle Verde, Los Berros) y el 25107 (Valle Verde, Asturias), quedan entre los 18 primeros de 109 códigos postales urbanos con las tres tormentas; el 25194, entre los cuatro primeros. No es una validación completa, pero indica que el modelo apunta en la dirección correcta.</p>
+      <h3>Qué no dice este mapa</h3>
+      <ul>
+        <li><b>No incluye el drenaje pluvial, los puentes, las alcantarillas ni los edificios.</b> Donde hay colectores, el agua real es menor. Cerca de los cruces de arroyos con carreteras, la mancha puede extenderse de más.</li>
+        <li><b>Las profundidades de los arroyos grandes están sobreestimadas.</b> Aplicamos la lluvia de una estación a toda la cuenca, sin reducirla por el tamaño de la cuenca, y las celdas de 20 m angostan los cauces. El nivel "muy alto" empieza en 2 m o en corrientes rápidas, así que esa clase es robusta aunque la profundidad exacta no lo sea.</li>
+        <li><b>El terreno es de 2009.</b> No refleja fraccionamientos, rellenos, canalizaciones ni obras posteriores.</li>
+        <li><b>Es peligro, no riesgo.</b> Todavía no cruza el agua con la población, las viviendas o la marginación.</li>
+        <li><b>Un código postal agrupa varias colonias.</b> Su porcentaje es un promedio y no aplica igual a cada una.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="texto alt" id="descargas">
+    <div class="estrecho">
+      <h2>Descargas</h2>
+      <ul class="descargas">
+        <li><a href="descargas/peligro_por_codigo_postal.csv">Tabla por código postal (CSV)</a> · porcentaje de superficie con agua y en peligro alto o muy alto con cada tormenta. <a href="descargas/LEEME.md">Diccionario de datos</a>.</li>
+        <li>Peligro en celdas de 20 m (GeoTIFF, EPSG:4487): <a href="descargas/peligro_TR10_20m.tif">10 años</a>, <a href="descargas/peligro_TR50_20m.tif">50 años</a> y <a href="descargas/peligro_TR100_20m.tif">100 años</a>.</li>
+        <li>Tormenta de 100 años, valores máximos por celda (GeoTIFF): <a href="descargas/profundidad_max_TR100_20m.tif">profundidad</a> (14 MB) y <a href="descargas/velocidad_max_TR100_20m.tif">velocidad</a> (3 MB).</li>
+        <li><a href="descargas/hondonadas_cerradas.geojson">Hondonadas cerradas (GeoJSON)</a>.</li>
+        <li><a href="mapas/Saltillo_peligro_inundacion_TR100.png">Mapa en alta resolución</a> con el ranking de códigos postales.</li>
+      </ul>
+      <footer class="pie">
+        <p class="pie-credito"><b>Estudio elaborado por CEDIL a solicitud de El Coahuilense.</b></p>
+        <div class="logos">
+          <div class="logo-bloque"><span>Elaboración</span><img src="img/cedil.png" alt="Centro de Estudios y Divulgación para la Libertad A.C. (CEDIL)" class="logo-cedil"></div>
+          <div class="logo-bloque"><span>A solicitud de</span><img src="img/elcoahuilense.svg" alt="El Coahuilense" class="logo-ec"></div>
+        </div>
+        <p>Datos: Modelo digital de terreno LiDAR 5 m y Marco Geoestadístico (INEGI); lluvia diaria (Servicio Meteorológico Nacional, CONAGUA); polígonos de códigos postales (SEPOMEX, datos.gob.mx); Catálogo Nacional de Códigos Postales (Correos de México). Mapa base: OpenFreeMap, datos de © OpenStreetMap. Una primera aproximación con el Índice de inundabilidad de CENAPRED está en el <a href="https://gonzaloovi.github.io/inundabilidad-coahuila/">mapa de zonas susceptibles de Coahuila</a>.</p>
+      </footer>
+    </div>
+  </section>
+
+  <script src="vendor/maplibre-gl/maplibre-gl.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

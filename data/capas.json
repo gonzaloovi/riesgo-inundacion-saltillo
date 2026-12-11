@@ -1,0 +1,52 @@
+{
+ "coordenadas": [
+  [
+   -101.14707233745945,
+   25.631917357839747
+  ],
+  [
+   -100.52137777576452,
+   25.631917357839747
+  ],
+  [
+   -100.52137777576452,
+   25.247322200111814
+  ],
+  [
+   -101.14707233745945,
+   25.247322200111814
+  ]
+ ],
+ "tormentas": {
+  "10": {
+   "archivo": "img/peligro_TR10.png",
+   "lluvia_mm": 58,
+   "urbano_ha": {
+    "bajo": 797.6,
+    "medio": 518.3,
+    "alto": 174.9,
+    "muy_alto": 434.0
+   }
+  },
+  "50": {
+   "archivo": "img/peligro_TR50.png",
+   "lluvia_mm": 84,
+   "urbano_ha": {
+    "bajo": 1348.4,
+    "medio": 881.0,
+    "alto": 306.4,
+    "muy_alto": 918.3
+   }
+  },
+  "100": {
+   "archivo": "img/peligro_TR100.png",
+   "lluvia_mm": 95,
+   "urbano_ha": {
+    "bajo": 1620.3,
+    "medio": 1053.5,
+    "alto": 374.7,
+    "muy_alto": 1156.8
+   }
+  }
+ }
+}
